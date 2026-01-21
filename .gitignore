@@ -1,0 +1,89 @@
+####################################
+# OS FILES
+####################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+####################################
+# ENV / SECRETS
+####################################
+.env
+.env.*
+config.env
+!.env.example
+
+####################################
+# NODE PACKAGE MANAGERS
+####################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+####################################
+# VITE + REACT
+####################################
+client/dist/
+client/.vite/
+client/.eslintcache
+
+####################################
+# EXPRESS / BACKEND
+####################################
+server/node_modules/
+server/logs/
+server/*.log
+server/coverage/
+server/.cache/
+
+####################################
+# DATABASE / STORAGE
+####################################
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+####################################
+# UPLOADS (OPTIONAL)
+####################################
+uploads/
+public/uploads/
+
+####################################
+# TESTING
+####################################
+coverage/
+.nyc_output/
+
+####################################
+# IDE / EDITORS
+####################################
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+
+####################################
+# TEMP / BACKUP FILES
+####################################
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+####################################
+# DOCKER (OPTIONAL)
+####################################
+docker-compose.override.yml
+
+####################################
+# MISC
+####################################
+.cache/
+.history/
